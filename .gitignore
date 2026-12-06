@@ -1,0 +1,9 @@
+
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+dist/
+build/
+node_modules/

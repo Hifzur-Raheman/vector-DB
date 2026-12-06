@@ -1,0 +1,108 @@
+[dotenv@17.3.1] injecting env (4) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+--------------------------------------------------
+🚀 Vector DB Server started at http://localhost:3000
+Endpoints:
+  POST /api/add    - Add text
+  POST /api/upload - Upload Image/PDF/Text file
+  POST /api/search - Search (text or multimodal)
+--------------------------------------------------
+[0mGET /api/health [32m200[0m 2.582 ms - 57[0m
+Generating embedding for text: "Artificial Intelligence (AI) is intelligence demon..."
+Initializing text model: Xenova/all-MiniLM-L6-v2...
+Storing vector in LanceDB...
+Connecting to LanceDB at: C:\nodejs\project\vectorDB\data\lancedb...
+Connected to LanceDB.
+Creating table 'documents' with dimension 384...
+Table 'documents' created successfully.
+[0mPOST /api/add [32m201[0m 325.106 ms - 184[0m
+Generating embedding for text: "Paris is the capital and most populous city of Fra..."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 33.200 ms - 138[0m
+Generating embedding for text: "The Great Barrier Reef is the world's largest cora..."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 25.117 ms - 148[0m
+Generating embedding for text: "Stray dogs are common in many large cities...."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 15.768 ms - 127[0m
+Generating embedding for text: "The quick brown fox jumps over the lazy dog...."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 18.202 ms - 128[0m
+Generating embedding for text: "The Eiffel Tower is a wrought-iron lattice tower o..."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 21.051 ms - 171[0m
+Generating embedding for text: "Machine learning is a subset of AI that focuses on..."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 18.539 ms - 173[0m
+Performing text search for: "animal in city" (Vector size: 384)
+Searching table 'documents' with vector size 384...
+[0mPOST /api/search [32m200[0m 58.502 ms - 24915[0m
+[0mGET /api/health [32m200[0m 0.453 ms - 57[0m
+Generating embedding for text: "Artificial Intelligence (AI) is intelligence demon..."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 35.460 ms - 184[0m
+Generating embedding for text: "Paris is the capital and most populous city of Fra..."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 20.302 ms - 138[0m
+Generating embedding for text: "The Great Barrier Reef is the world's largest cora..."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 28.997 ms - 148[0m
+Generating embedding for text: "Stray dogs are common in many large cities...."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 17.944 ms - 127[0m
+Generating embedding for text: "The quick brown fox jumps over the lazy dog...."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 19.841 ms - 128[0m
+Generating embedding for text: "The Eiffel Tower is a wrought-iron lattice tower o..."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 22.688 ms - 171[0m
+Generating embedding for text: "Machine learning is a subset of AI that focuses on..."
+Storing vector in LanceDB...
+[0mPOST /api/add [32m201[0m 18.038 ms - 173[0m
+Performing text search for: "animal in city" (Vector size: 384)
+Searching table 'documents' with vector size 384...
+[0mPOST /api/search [32m200[0m 16.548 ms - 24924[0m
+Generating CLIP embedding for image: test_cat.png
+Initializing CLIP models: Xenova/clip-vit-base-patch32...
+Creating table 'multimodal' with dimension 512...
+Table 'multimodal' created successfully.
+[0mPOST /api/upload [32m201[0m 1293.314 ms - 111[0m
+Generating CLIP embedding for image: test_mountain.png
+[0mPOST /api/upload [32m201[0m 106.912 ms - 116[0m
+Extracting text from file: space.txt
+Generating text embedding for file content...
+[0mPOST /api/upload [32m201[0m 19.845 ms - 111[0m
+Performing text search for: "a feline pet" (Vector size: 384)
+Searching table 'documents' with vector size 384...
+[0mPOST /api/search [32m200[0m 18.013 ms - 24901[0m
+Performing text search for: "snowy peaks" (Vector size: 384)
+Searching table 'documents' with vector size 384...
+[0mPOST /api/search [32m200[0m 14.066 ms - 24997[0m
+Performing text search for: "moon landing" (Vector size: 384)
+Searching table 'documents' with vector size 384...
+[0mPOST /api/search [32m200[0m 13.765 ms - 25275[0m
+Performing CLIP search for: "animal in city" (Vector size: 512)
+Searching table 'multimodal' with vector size 512...
+[0mPOST /api/search [32m200[0m 22.073 ms - 21157[0m
+Performing text search for: "animal in city" (Vector size: 384)
+Searching table 'documents' with vector size 384...
+[0mPOST /api/search [32m200[0m 18.956 ms - 41488[0m
+[0mPOST /api/upload [31m500[0m 881.376 ms - 62[0m
+Extracting text from file: BTK_website_header_video.mp4
+Generating text embedding for file content...
+[0mPOST /api/upload [32m201[0m 942.294 ms - 130[0m
+Performing text search for: "animal in city" (Vector size: 384)
+Searching table 'documents' with vector size 384...
+[0mPOST /api/search [32m200[0m 21.194 ms - 41488[0m
+Initializing CLAP models: Xenova/clap-htsat-fused...
+[0mPOST /api/search [31m500[0m 6.872 ms - 96[0m
+Initializing CLAP models: Xenova/clap-htsat-fused...
+[0mPOST /api/search [31m500[0m 3.816 ms - 96[0m
+Performing CLIP search for: "animal in city" (Vector size: 512)
+Searching table 'multimodal' with vector size 512...
+[0mPOST /api/search [32m200[0m 19.825 ms - 21157[0m
+[0mGET / [33m404[0m 130.228 ms - 139[0m
+[0mGET / [33m404[0m 5.546 ms - 139[0m
+[0mGET / [33m404[0m 1.499 ms - 139[0m
+[0mGET / [33m404[0m 4.079 ms - 139[0m
+[0mGET / [33m404[0m 0.595 ms - 139[0m
+[0mGET / [33m404[0m 0.629 ms - 139[0m
